@@ -1,0 +1,6 @@
+{% capture content %}
+<h1>{{ title | escape }}</h1>
+<ul>
+{% for product in products %}  <li><a href="/products/{{ product.id }}">{{ product.name | escape }}</a> {{ product.price }}</li>
+{% endfor %}</ul>
+{% endcapture %}{% render 'layout', title: title, content: content %}
