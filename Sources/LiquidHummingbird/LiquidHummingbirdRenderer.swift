@@ -43,9 +43,10 @@ public struct LiquidHummingbirdRenderer: Sendable {
     ///   - context: The model whose properties become template variables.
     ///   - status: The response status. Defaults to `200 OK`.
     /// - Returns: The rendered view.
-    /// - Throws: ``LiquidHummingbirdError``, `LiquidJSONError` when the model does
-    ///   not encode as an object or holds a number Liquid cannot represent, the
-    ///   model's `EncodingError`, a Liquid error, or `CancellationError`.
+    /// - Throws: ``LiquidHummingbirdError``, a Liquid JSON conversion failure
+    ///   when the model does not encode as an object or holds a number Liquid
+    ///   cannot represent, the model's `EncodingError`, a Liquid error, or
+    ///   `CancellationError`.
     public func render(_ name: String, _ context: some Encodable,
                        status: HTTPResponse.Status = .ok) async throws -> LiquidHummingbirdView {
         try await render(name, context: try LiquidObject(encoding: context), status: status)
