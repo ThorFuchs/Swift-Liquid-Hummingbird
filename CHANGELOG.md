@@ -4,6 +4,8 @@ All notable changes are listed here. The format follows [Keep a Changelog](https
 
 ## Unreleased
 
+- [Website](https://thorfuchs.github.io/Swift-Liquid-Hummingbird/) with a start page. Old links to the documentation still work.
+- README: banner.
 - README: the package is released as a beta, and it combines with Swift-JSON 2.x.
 
 ## 1.0.0-beta.1 (2026-12-20)

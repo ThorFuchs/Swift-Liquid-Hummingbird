@@ -1,0 +1,20 @@
+{
+  "repository": "Swift-Liquid-Hummingbird",
+  "name": "Liquid Hummingbird",
+  "title": "Swift Liquid Hummingbird: Liquid templates for Hummingbird 2",
+  "description": "Liquid templates for Hummingbird 2. Parsed once at startup, rendered from any route into an HTML response.",
+  "family": "liquid",
+  "mark": "M16 5.5C20 11 24 16 24 20.300A8 8 0 0 1 8 20.300C8 16 12 11 16 5.500zM12.200 20.500C12.200 22.700 13.800 24.300 16 24.500",
+  "nav": [["#get-started", "Get started"], ["#how", "How it behaves"], ["#documentation", "Documentation"]],
+  "docs": {
+    "command": ["Scripts/build-docs.sh", ".build/docs/LiquidHummingbird.doccarchive"],
+    "archives": ".build/docs",
+    "modules": ["LiquidHummingbird"]
+  },
+  "outputs": {
+    "page": ["python3", "Documentation/Site/Example/ask.py", "/"],
+    "typo": ["python3", "Documentation/Site/Example/ask.py", "/typo"]
+  },
+  "prereleases": true,
+  "former_root": "LiquidHummingbird"
+}

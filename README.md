@@ -1,7 +1,13 @@
-# Swift-Liquid-Hummingbird
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="Documentation/Identity/dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="Documentation/Identity/light.svg">
+    <img alt="Swift Liquid Hummingbird" src="Documentation/Identity/light.png" width="100%">
+  </picture>
+</h1>
 
 [![CI](https://github.com/ThorFuchs/Swift-Liquid-Hummingbird/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/ThorFuchs/Swift-Liquid-Hummingbird/actions/workflows/ci.yml)
-[![Documentation](https://github.com/ThorFuchs/Swift-Liquid-Hummingbird/actions/workflows/docs.yml/badge.svg?branch=main)](https://thorfuchs.github.io/Swift-Liquid-Hummingbird/documentation/liquidhummingbird/)
+[![Documentation](https://github.com/ThorFuchs/Swift-Liquid-Hummingbird/actions/workflows/website.yml/badge.svg?branch=main)](https://thorfuchs.github.io/Swift-Liquid-Hummingbird/)
 [![Swift 6.4+](https://img.shields.io/badge/Swift-6.4%2B-F05138?logo=swift&logoColor=white)](#requirements)
 [![Hummingbird 2](https://img.shields.io/badge/Hummingbird-2-555)](https://github.com/hummingbird-project/hummingbird)
 [![Linux | macOS 15+](https://img.shields.io/badge/platforms-Linux%20%7C%20macOS%2015%2B-555)](#requirements)
@@ -13,7 +19,7 @@
 
 > **Status:** beta. The current release is [`1.0.0-beta.1`](https://github.com/ThorFuchs/Swift-Liquid-Hummingbird/releases/tag/1.0.0-beta.1); a new beta may still change the API.
 
-[Documentation](https://thorfuchs.github.io/Swift-Liquid-Hummingbird/documentation/liquidhummingbird/) · [Example server](Examples/HummingbirdServer) · [Changelog](CHANGELOG.md) · [Vapor sibling](https://github.com/ThorFuchs/Swift-Liquid-Vapor)
+[Website](https://thorfuchs.github.io/Swift-Liquid-Hummingbird/) · [Documentation](https://thorfuchs.github.io/Swift-Liquid-Hummingbird/documentation/liquidhummingbird/) · [Example server](Examples/HummingbirdServer) · [Changelog](CHANGELOG.md) · [Vapor sibling](https://github.com/ThorFuchs/Swift-Liquid-Vapor)
 
 ## Quick start
 
