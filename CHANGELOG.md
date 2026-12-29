@@ -4,6 +4,10 @@ All notable changes are listed here. The format follows [Keep a Changelog](https
 
 ## Unreleased
 
+- README: the package is released as a beta, and it combines with Swift-JSON 2.x.
+
+## 1.0.0-beta.1 (2026-12-20)
+
 ### Added
 
 - `LiquidHummingbirdTemplates`: an immutable, parsed template set, from sources or from a directory of `.liquid` files read once at startup.
