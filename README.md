@@ -11,7 +11,7 @@
 
 `LiquidHummingbird` parses your Liquid templates once at startup and renders them into HTML responses from any route. It is an opt-in companion for Hummingbird applications that want Liquid; it does not replace Mustache or change Hummingbird's defaults.
 
-> **Status:** pre-release. No version has been tagged yet; the first release will be `1.0.0-beta.1`.
+> **Status:** beta. The current release is [`1.0.0-beta.1`](https://github.com/ThorFuchs/Swift-Liquid-Hummingbird/releases/tag/1.0.0-beta.1); a new beta may still change the API.
 
 [Documentation](https://thorfuchs.github.io/Swift-Liquid-Hummingbird/documentation/liquidhummingbird/) · [Example server](Examples/HummingbirdServer) · [Changelog](CHANGELOG.md) · [Vapor sibling](https://github.com/ThorFuchs/Swift-Liquid-Vapor)
 
@@ -24,8 +24,6 @@
 // target dependencies
 .product(name: "LiquidHummingbird", package: "Swift-Liquid-Hummingbird"),
 ```
-
-Until the first tag, use `branch: "main"`.
 
 ```swift
 import Hummingbird
@@ -98,7 +96,7 @@ swift run LiquidHummingbirdExample      # 127.0.0.1:8080, set LIQUIDHUMMINGBIRD_
 
 iOS, tvOS, watchOS, visionOS and WebAssembly are out of scope: this is a server package. The adapter enables none of Hummingbird's optional package traits.
 
-Swift-Liquid 4 depends on Swift-JSON 1.x. Until it moves to Swift-JSON 2.0, an application cannot combine this package with a [Swift-JSON-Hummingbird](https://github.com/ThorFuchs/Swift-JSON-Hummingbird) release that requires Swift-JSON 2.x.
+Swift-Liquid accepts Swift-JSON 2.x since 4.0.2, so an application can use this package together with [Swift-JSON-Hummingbird](https://github.com/ThorFuchs/Swift-JSON-Hummingbird) 1.0.0 or later. SwiftPM then picks Swift-Liquid 4.0.2 or later.
 
 ## Versioning
 
